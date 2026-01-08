@@ -1,2 +1,2 @@
 # test_hola
-test repo
+Este es un repositorio de ejemplo para entender GIT
